@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color:#0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    height:50px;
+    background-image: url(Amazon_1.jpg);
+    background-size:cover;
+    width: 100%;
+
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+.first{
+    font-size:0.85rem;
+    color: #cccccc;
+    margin-left:25px;
+}
+.second{
+    font-size: 1 rem;
+    
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.navsearch{
+    display: flex;
+    margin-left: 10px;
+    width: 650px;
+    height:40px;
+    border-top-left-radius:4px;
+}
+.op1{
+    background-color: #f3f3f3;
+    font-size: 14px arial;
+    border-top-left-radius:4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.search-space{
+    width:100%;
+    font-size:1rem;
+    border:none;
+}
+.search-icon{
+   background-color: rgb(255, 157, 0);
+   width:45px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-top-right-radius:5px ;
+   border-bottom-right-radius: 5px;
+}
+.country-icon{
+    color: #ffffff;
+    font-size: 16px arial;
+    margin-left: 10px;
+    display: flex;
+}
+.sign{
+    font-size:14px ;
+    margin-left: 10px;
+}
+.account{
+    font-size: 16px;
+}
+.r1{
+    font-size: 12px;
+    margin-left:10px ;
+}
+.o1{
+    font-size: 16px;
+}
+.nav-a{
+    background-color: #222f3d;
+    color: #cccccc;
+    
+}
+.navlink{
+    background-color: #222f3d;
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+.navlink a{
+    color: white;
+    text-decoration: none;
+    font-weight: 12px;
+}
+.hero-section{
+    background-image: url(head.jpg);
+    background-size: cover;
+    height: 350px;
+}
+.shop-section{
+    background-color: rgb(255, 170, 0);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+}
+.box{
+    height:250px;
+    width: 23%;
+    background-color:white;
+    margin-top: 10px;
+}
+.box-content{
+   margin-left:10px;
+   margin-right:10px;
+    
+}
+.box-img1{
+    background-image: url(01.jpg);
+    background-size:cover;
+    height: 200px;
+    
+}
+.box-content p{
+    color: rgba(0, 128, 0, 0.539);
+}
+.box-img2{
+    background-image: url(h3.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img3{
+    background-image:url(h4.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img4{
+    background-image:url(m2.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img5{
+    background-image:url(m3.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img6{
+    background-image:url(m4.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img7{
+    background-image:url(h4.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.box-img8{
+    background-image:url(m2.jpg);
+    background-size: cover;
+    height: 200px;
+}
+.section{
+   background-color:hotpink;
+   height:40px;
+   width: 100%;
+}
+h1{
+    background-color:white;
+    display: flex;
+    justify-content: center;
+}
+.sign{
+    background-color: white;
+    display: flex;
+    justify-content:center;
+   
+}
+.sign-in{
+    background-color:rgba(255, 255, 0, 0.976);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    height:40px;
+    width: 200px;
+    border: none;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.para{
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.s{
+    color:rgba(0, 128, 0, 0.603)
+}
+.goto-head{
+    background-color:#222f3d;
+    height:50px;
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.goto-head a{
+    text-decoration: none;
+    color: white;
+}
+.foot{
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    height:500px;
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.foot1{
+    color: white;
+    margin-top: 45px;
+    text-align: center;
+}
+.foot2{
+    color: white;
+    margin-top: 45px;
+}
+
+.foot3{
+    color: white;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.foot4{
+    color: white;
+    margin-top: 45px;
+    text-align: center;
+}
+.foot a{
+    color: rgba(255, 255, 255, 0.632);
+    display: flex;
+    justify-content: center;   
+    margin-top: 15px; 
+    text-decoration: none;
+}
+.foot a:hover{
+    text-decoration: underline;
+}
+.foot5{
+    background-color: rgba(0, 0, 0, 0.8);
+    color:white;
+    height: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
